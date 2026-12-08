@@ -89,11 +89,13 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Cloverly Agentic Access](https://apis.io/agentic-access/cloverly/cloverly-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (4)
 
 The data models the API reads and writes.
 
+- [Account](https://apis.io/schemas/cloverly/cloverly-account/)
 - [Cloverly Estimate](https://apis.io/schemas/cloverly/cloverly-estimate/)
+- [Offset](https://apis.io/schemas/cloverly/cloverly-offset/)
 - [Cloverly Purchase](https://apis.io/schemas/cloverly/cloverly-purchase/)
 
 #### JSON Structure (1)
@@ -170,23 +172,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.cloverly.com/)
 - [Documentation](https://docs.cloverly.com)
 - [API reference](https://docs.cloverly.com)
+- [Support](https://help.cloverly.com/knowledge)
 - [Blog](https://cloverly.com/blog)
+- [Terms of service](https://cloverly.com/terms-of-service)
+- [Privacy policy](https://cloverly.com/privacy-policy)
 - [GitHub](https://github.com/cloverly)
 
 ## API Evangelist rating
 
-**Kin Score 41.0** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 41.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 57.0 |
+| Contract quality | 68.0 |
 | Contract governance | 27.3 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 48.8 |
-| Access clarity | 28.9 |
+| Access clarity | 23.4 |
 
-**Agent readiness 20.6** — agent-aware
+**Agent readiness 27.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -196,8 +201,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -211,8 +216,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 13.9** — Energy & Utilities
+**Regulatory alignment 9.0** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cloverly/](https://apis.io/providers/cloverly/).
 
