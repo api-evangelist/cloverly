@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Cloverly is an Atlanta-headquartered climate technology company that operates a developer-first carbon-credit infrastructure platform. The Cloverly API estimates and purchases verified carbon offsets in real time across a curated portfolio of reforestation, biochar, direct air capture, renewable energy, and methane-abatement projects sourced from registries such as Verra, Gold Standard, ACR, Climate Action Reserve, and Puro.earth. The Catalyst product extends the same platform to project developers managing inventory, pricing, content, payments, and omnichannel distribution. In 2024 Cloverly was acquired by Climate Impact X (CIX), the Singapore-based carbon exchange, and has since operated as the technology arm powering CIX-aligned voluntary carbon market infrastructure.
+Cloverly is an Atlanta-headquartered climate technology company that operates a developer‑first carbon‑credit infrastructure platform. The Cloverly API estimates and purchases verified carbon offsets in real time across a curated portfolio of reforestation, biochar, direct‑air‑capture, renewable energy, and methane‑abatement projects sourced from registries such as Verra, Gold Standard, ACR, Climate Action Reserve, and Puro.earth. The Catalyst product extends the same platform to project developers managing inventory, pricing, content, payments, and omnichannel distribution. In 2024 Cloverly was acquired by Climate Impact X (CIX), the Singapore‑based carbon exchange, and has since operated as the technology arm powering CIX‑aligned voluntary carbon market infrastructure. Cloverly’s services enable businesses to automatically calculate, offset, and report their carbon footprints, supporting sustainability goals and compliance with emerging ESG regulations while providing transparent, verifiable impact data to end‑users.
 
 **Areas:** Carbon · Carbon Credits · Carbon Offsets · Catalyst · Climate · Climate Action · Climate Impact X · CIX · Decarbonization · ESG · Greenhouse Gas · Net Zero
 
@@ -171,6 +171,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.cloverly.com/)
 - [Documentation](https://docs.cloverly.com)
+- [Getting started](https://docs.cloverly.com/#quick-start)
 - [API reference](https://docs.cloverly.com)
 - [Support](https://help.cloverly.com/knowledge)
 - [Blog](https://cloverly.com/blog)
